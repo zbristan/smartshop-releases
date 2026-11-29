@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/zbristan/smartshop-releases/releases/download/v1.0.2/SmartShop-1.0.2-setup.exe",
-  "sha256": "c476ea462d5d571de0e2f6402b9f23bafb123310b2752e804619e5ee6cad1b71",
-  "notes": "Updates now show their progress and install by themselves.",
-  "signature": "MnHaXo-i_XcJTUgod3O3TWgbhSaUgQbG-magtgrE1s5XXfM00If8ab0aOes12wjdwN80RA-nT6QoeVXYli5dDA"
+  "version": "1.0.3",
+  "url": "https://github.com/zbristan/smartshop-releases/releases/download/v1.0.3/SmartShop-1.0.3-setup.exe",
+  "sha256": "ab6a51d6a64c720bbb95dbd4ec25a18948bac37113662cc03ab8de8ddcb9f85c",
+  "notes": "Improved on the calculations in the system to maintain accuracy.",
+  "signature": "pXNj4kNt73tTpIWIWI5oySw_NucX1MBS1FKFwRxhSBt_u1yVBc6vqKp_Amoz_NYHDQyiJekzL5TFREOBp4G_Cw"
 }
