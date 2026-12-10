@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/zbristan/smartshop-releases/releases/download/v1.0.3/SmartShop-1.0.3-setup.exe",
-  "sha256": "ab6a51d6a64c720bbb95dbd4ec25a18948bac37113662cc03ab8de8ddcb9f85c",
-  "notes": "Improved on the calculations in the system to maintain accuracy.",
-  "signature": "pXNj4kNt73tTpIWIWI5oySw_NucX1MBS1FKFwRxhSBt_u1yVBc6vqKp_Amoz_NYHDQyiJekzL5TFREOBp4G_Cw"
+  "version": "1.1.0",
+  "url": "https://github.com/zbristan/smartshop-releases/releases/download/v1.1.0/SmartShop-1.1.0-setup.exe",
+  "sha256": "df2c8deafdf616d29413a2b038d960f2ba77c9ef1b3311e0da165bbd19d448d2",
+  "notes": "What's new in SmartShop\n\n\u2022 Sell by the half, quarter or litre. You can now stock and sell in decimals, such as 1.5 L of oil, 2.5 kg of rice or 5.5 m of cable. Items counted in pieces stay whole numbers.\n\n\u2022 Track phones by IMEI (electronics shops). Switch on Track IMEI / serial numbers for a product. You enter each phone's IMEI when it arrives, pick or scan it when you sell, and find any phone later on the new Devices page. If you don't sell phones, you won't see any of this.\n\n\u2022 Never sell expired goods. Switch on Track expiry dates for a product. SmartShop asks for the expiry date when stock arrives and sells the oldest stock first. It also blocks sales of expired items. The new Expiry Dates page shows what has expired or is about to expire, and lets you remove it from stock. If you don't use expiry dates, you won't see this.\n\n\u2022 Follow your shop from your phone. The shop owner website now has pages for expiry dates, phones by IMEI, and suppliers and orders (who you owe and what is late). It also has a list of items to reorder with suggested quantities, a searchable list of recent sales, and alerts on the home page.\n\nFixed: scrolling with the mouse no longer changes a number or drop-down by accident. They change only after you click into them.\n\n\u2022 Easier subscription: if online payment isn't available, it is greyed out. A new Message us on WhatsApp button opens WhatsApp with your Computer ID already filled in.",
+  "signature": "jLEuzfS89RAMQKKP5dMLF1X6TA1cV5gtJcbj-IzRAPPP-Pfk9yK5eox_sviYq9pTgnxjjj2Kl-hSGXW9VmjOBQ"
 }
